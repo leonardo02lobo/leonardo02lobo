@@ -26,7 +26,8 @@
 {
   "nombre": "Leonardo Lobo",
   "ubicacion": "UNET — Ingeniería en Informática",
-  "enfoque": ["Java & Spring Boot", "Python", "Ciberseguridad", "IA aplicada"],
+  "enfoque": ["Java & Spring Boot", "Python", "Odoo 17/18/19 (Community & Enterprise)", "Ciberseguridad", "IA aplicada"],
+  "experiencia": "+1 año desarrollando sobre Odoo 17, 18 y 19 (Community & Enterprise)",
   "actualmente": [
     "Fundamentos de ciberseguridad (redes, vulnerabilidades web, hardening)",
     "Arquitectura backend (clean code, diseño por capas, testing)"
@@ -52,6 +53,7 @@ leonardo@unet:~$ cat skills.json --pretty
 | :--- | :--- |
 | **Backend & Core** | ![Java](https://img.shields.io/badge/Java-161b22?style=flat-square&logo=openjdk&logoColor=f2a01f) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-161b22?style=flat-square&logo=springboot&logoColor=00ff9c) ![Python](https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=00d2d2) ![FastAPI](https://img.shields.io/badge/FastAPI-161b22?style=flat-square&logo=fastapi&logoColor=00ff9c) ![.NET](https://img.shields.io/badge/.NET-161b22?style=flat-square&logo=dotnet&logoColor=00d2d2) ![Node.js](https://img.shields.io/badge/Node.js-161b22?style=flat-square&logo=nodedotjs&logoColor=00ff9c) ![Express](https://img.shields.io/badge/Express-161b22?style=flat-square&logo=express&logoColor=e6edf3) ![MySQL](https://img.shields.io/badge/MySQL-161b22?style=flat-square&logo=mysql&logoColor=00d2d2) |
 | **Frontend & Web** | ![Astro](https://img.shields.io/badge/Astro-161b22?style=flat-square&logo=astro&logoColor=f2a01f) ![TypeScript](https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logo=typescript&logoColor=00d2d2) ![JavaScript](https://img.shields.io/badge/JavaScript-161b22?style=flat-square&logo=javascript&logoColor=f2a01f) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-161b22?style=flat-square&logo=tailwindcss&logoColor=00d2d2) |
+| **ERP & Odoo** | ![Odoo](https://img.shields.io/badge/Odoo_17_·_18_·_19-161b22?style=flat-square&logo=odoo&logoColor=00ff9c) ![Community & Enterprise](https://img.shields.io/badge/Community_%26_Enterprise_(+1_año)-161b22?style=flat-square&logoColor=00d2d2) |
 | **Seguridad & IA** | ![Kali Linux](https://img.shields.io/badge/Kali_Linux-161b22?style=flat-square&logo=kalilinux&logoColor=00d2d2) ![Claude](https://img.shields.io/badge/Claude-161b22?style=flat-square&logo=anthropic&logoColor=f2a01f) ![OpenAI](https://img.shields.io/badge/OpenAI-161b22?style=flat-square&logo=openai&logoColor=00ff9c) ![Docker](https://img.shields.io/badge/Docker-161b22?style=flat-square&logo=docker&logoColor=00d2d2) |
 
 ---
