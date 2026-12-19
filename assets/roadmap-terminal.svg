@@ -1,0 +1,57 @@
+<svg width="850" height="185" viewBox="0 0 850 185" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .font { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .dim { fill: #8b949e; font-size: 12px; }
+    .accent { fill: #00ff9c; font-size: 12px; font-weight: 600; }
+    .cmd { fill: #e6edf3; font-size: 12px; }
+    .title { fill: #e6edf3; font-size: 13px; font-weight: 700; }
+    .tag { fill: #00d2d2; font-size: 11px; }
+  </style>
+
+  <!-- Terminal Window -->
+  <rect x="1" y="1" width="848" height="183" rx="7" fill="#161b22" stroke="#30363d" stroke-width="1.5" />
+
+  <!-- Header Bar -->
+  <path d="M1 8C1 4.13401 4.13401 1 8 1H842C845.866 1 849 4.13401 849 8V34H1V8Z" fill="#1c2129" />
+  <line x1="1" y1="34" x2="849" y2="34" stroke="#30363d" stroke-width="1" />
+
+  <circle cx="20" cy="17.5" r="4.5" fill="#f2a01f" fill-opacity="0.75" />
+  <circle cx="35" cy="17.5" r="4.5" fill="#00d2d2" fill-opacity="0.75" />
+  <circle cx="50" cy="17.5" r="4.5" fill="#00ff9c" fill-opacity="0.75" />
+  <text x="68" y="21.5" class="font dim">~/trayectoria</text>
+
+  <!-- Prompt -->
+  <text x="26" y="60" class="font dim">leonardo@unet:~</text>
+  <text x="138" y="60" class="font accent">$</text>
+  <text x="150" y="60" class="font cmd">./trayectoria --timeline</text>
+
+  <!-- Timeline Horizontal Line -->
+  <line x1="95" y1="102" x2="755" y2="102" stroke="#30363d" stroke-width="2" />
+
+  <!-- Node 1: 2022 -->
+  <circle cx="95" cy="102" r="14" fill="#1c2129" stroke="#00ff9c" stroke-width="1.5" />
+  <text x="95" y="106" text-anchor="middle" font-size="13">🏛️</text>
+  <text x="95" y="134" text-anchor="middle" class="font accent">2022</text>
+  <text x="95" y="152" text-anchor="middle" class="font title">Inicio UNET</text>
+
+  <!-- Node 2: 2024 -->
+  <circle cx="315" cy="102" r="14" fill="#1c2129" stroke="#00ff9c" stroke-width="1.5" />
+  <text x="315" y="106" text-anchor="middle" font-size="13">👨‍💻</text>
+  <text x="315" y="134" text-anchor="middle" class="font accent">2024</text>
+  <text x="315" y="152" text-anchor="middle" class="font title">Full-Stack</text>
+  <text x="315" y="168" text-anchor="middle" class="font tag">Java · Spring Boot</text>
+
+  <!-- Node 3: 2025 -->
+  <circle cx="535" cy="102" r="14" fill="#1c2129" stroke="#00ff9c" stroke-width="1.5" />
+  <text x="535" y="106" text-anchor="middle" font-size="13">⚙️</text>
+  <text x="535" y="134" text-anchor="middle" class="font accent">2025</text>
+  <text x="535" y="152" text-anchor="middle" class="font title">Ciberseguridad &amp; IA</text>
+  <text x="535" y="168" text-anchor="middle" class="font tag">Python</text>
+
+  <!-- Node 4: Meta -->
+  <circle cx="755" cy="102" r="14" fill="#1c2129" stroke="#f2a01f" stroke-width="1.5" />
+  <text x="755" y="106" text-anchor="middle" font-size="13">🏆</text>
+  <text x="755" y="134" text-anchor="middle" class="font" fill="#f2a01f" font-size="12" font-weight="600">META</text>
+  <text x="755" y="152" text-anchor="middle" class="font title">Liderazgo Técnico</text>
+  <text x="755" y="168" text-anchor="middle" class="font tag">Kali Linux</text>
+</svg>
