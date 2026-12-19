@@ -5,7 +5,7 @@
 <br />
 
 <div align="center">
-  <a href="https://portafolio-web-mmtl.vercel.app">
+  <a href="https://leonardolobo.vercel.app">
     <img src="https://img.shields.io/badge/Portafolio_Web-0d1117?style=for-the-badge&logo=vercel&logoColor=00ff9c" alt="Portafolio Web" />
   </a>
   <a href="https://www.linkedin.com/in/leonardo-jose-lobo-candelario-0705b634a/">
@@ -33,7 +33,7 @@
     "Arquitectura backend (clean code, diseño por capas, testing)"
   ],
   "entorno": "Kali Linux / Linux",
-  "portafolio": "https://portafolio-web-mmtl.vercel.app"
+  "portafolio": "https://leonardolobo.vercel.app"
 }
 ```
 
@@ -83,5 +83,5 @@ leonardo@unet:~$ ./proyectos --featured
 ---
 
 <div align="center">
-  <sub><code>● leonardo@unet</code> · <a href="https://portafolio-web-mmtl.vercel.app">portafolio-web-mmtl.vercel.app</a></sub>
+  <sub><code>● leonardo@unet</code> · <a href="https://leonardolobo.vercel.app">leonardolobo.vercel.app</a></sub>
 </div>
